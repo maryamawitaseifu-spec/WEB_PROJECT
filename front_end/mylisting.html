@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>my listings | Bete</title>
+        <link rel="stylesheet" href="mylisting.css"> 
+        <!--The below code is for the font -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <h1>My listings</h1>
+            <a href="homepage.html">View website</a>
+            <button type="button" id="add-btn"> + Add Property</button>
+        </header>
+        <main>
+            <section>
+                <div>
+                    <table id="listings-table">
+                        <tr>
+                            <th>Property</th>
+                            <th>Type</th>
+                            <th>Price(ETB)</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                        <tr>
+                            <td>3-bedroom house</td>
+                            <td>Sale</td>
+                            <td>12,500,000</td>
+                            <td id="house-status">Available</td>
+                            <td>
+                                <button type="button">Edit</button>
+                                <button type="button" id="sold-btn">Mark sold</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2-bedroom Apartment</td>
+                            <td>Rent</td>
+                            <td>45,000/month</td>
+                            <td id="rented-btn">Rented</td>
+                            <td>
+                                <button type="button">Edit</button>
+                                <button type="button" id="relist-btn">Relist</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Residential plot</td>
+                            <td>Sale</td>
+                            <td>1,800,000</td>
+                            <td id="draft-btn">Draft</td>
+                            <td>
+                                <button type="button">Edit</button>
+                                <button type="button" id="publish-btn">Publish</button>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </section>
+            <section>
+                <form id="property-form"> 
+                    <h2>Add a property</h2>
+                    <div>
+                        <label for="title">Title</label>
+                        <input type="text" id ="title" name="Title" required>
+                    </div>
+                    <div>
+                    <label for="type">Type</label>
+                    <select id="type" name="Type">
+                        <option value="House">House</option>
+                        <option value="Land">Plot/Land</option>
+                        <option value="Apartment">Apartment</option>
+                    </select>
+                    </div>
+                    <div>
+                    <label for="for">For</label>
+                    <select id="for" name="For">
+                        <option value="Sale">Sale</option>
+                        <option value="Rent">Rent</option>
+                    </select>
+                    </div>
+                    <div>
+                    <label for="price">Price</label>
+                    <input type="number" id="price" name="price" required>
+                    </div>
+                    <div class="half">
+                    <label for="location">Location</label>
+                    <input type="text" id="location" name="Location">
+                    </div>
+                    <div class="half">
+                    <label for="phone_number" >Contact Phone</label>
+                    <input type="tel" id="phone_number" name="contact_phone">
+                    </div>
+                    <div class="full">
+                    <label for="Description" >Description</label>
+                    <input type="text" id="Description" name="description">
+                    </div>
+                    <div class="photos">
+                    <label for="Photos">Photos</label>
+                    <input type="file" id="Photos" name="photos" multiple accept="image/*">
+                    </div>
+                    <button type="submit" id="Publish_Listing">Publish Listing</button>
+                </form>
+            </section>
+        </main>
+        <footer></footer>
+        <script src ="mylisting.js"></script>
+    </body>
+</html>
