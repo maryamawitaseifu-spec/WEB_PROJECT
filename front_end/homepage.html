@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <meta name ="Description" content="online marketplace for properties">
+        <title>bete</title>
+        <link rel="stylesheet" href="homepage.css">
+        <!--added these linked below for the specific font i wanted.-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+       <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+       <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <h2>Bete</h2> 
+            
+           <nav>
+             <a href="#">Buy</a>
+             <a href="#">Rent</a>
+             <a href="#">Land</a>
+             <a href="mylisting.html">Manager Login</a>
+          </nav>
+        </header>
+        <main>
+            <section class="hero">
+            <h1>Find Your Next Home</h1>
+           <form id="searchForm">
+            <div>
+            <label for="location">Location:</label><br>
+            <input type="text" id="location" name="Location"><br>
+            </div>
+            <div>
+            <label for="type">Type</label><br>
+            <select id="type" name="type">
+                <option value="">Any type</option>
+                <option value="1_bedroom">1 Bedroom</option>
+                <option value="2_bedroom">2 Bedroom</option>
+                <option value="3_bedroom">3 bedroom</option>
+            </select><br>
+            </div>
+            <div>
+            <label for="max_price">Max price(Birr)</label><br>
+            <input type="number" id="max_price" name="max_price">
+            </div>
+            <button type="submit">Search</button>
+            </form>
+            </section>
+            <section>
+            <div class="sameline">
+            <h2>Latest Listings</h2>
+            <div class="sort">
+                <label for="sort">Sort:</label>
+                <select id="sort">
+                    <option value="new">New</option>
+                    <option value="old">Old</option>
+                </select>
+            </div>
+            </div>
+            <div class="cards">
+                <article class="card" data-type="1_bedroom" data-price="3000000" data-location="bole">
+                    <img src="1bed.jpg" alt="one-bedroom house">
+                    <p class="status">For sale</p>
+                    <h3>ETB 3,000,000 </h3>
+                    <p>1-bedroom house · Bole</p>
+                    <p class="details">1 bed · 1 bath · 45 m²</p>
+                    <a href="details.html">View details</a>
+                </article>
+                <article class="card" data-type="2_bedroom" data-price="7000000" data-location="alembank">
+                <img src="2bed.jpg" alt="two-bedroom house">
+                   <p class="status">For sale</p>
+                   <h3>ETB 7,000,000 </h3>
+                   <p>2-bedroom house · Alembank</p>
+                   <p class="details">2 bed · 1 bath · 90 m²</p>
+                   <a href="details.html">View details</a>
+                </article>
+                <article class="card" data-type="3_bedroom" data-price="12500000" data-location="ayertena">
+                   <img src="3bed.jpg" alt="Three-bedroom house">
+                   <p class="status">For sale</p>
+                   <h3>ETB 12,500,000</h3>
+                   <p>3-bedroom house · Ayertena </p>
+                   <p class="details">3 bed · 2 bath · 150 m²</p>
+                   <a href="details.html">View details</a>    
+                </article>
+            </div>
+            </section>
+
+        </main>
+        <footer></footer>
+        <script src="homepage.js"></script>
+    </body>
+</html>
