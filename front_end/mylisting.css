@@ -1,0 +1,87 @@
+body{
+    font-family: "Space mono" , monospace;
+    background-color: whitesmoke;
+}
+header{
+    display: flex;
+    align-items: center;
+    gap:16px;
+}
+header h1{
+    margin-right: auto;
+}
+header button{
+    background-color: #b5541a;
+    color:white;
+}
+header button,
+form button {
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+section{
+    background-color: white;
+    border: 1px solid #e5e5e0;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+table{
+    width:100%;
+    border-collapse: collapse;
+}
+th, td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #e5e5e0;
+}
+td button{
+    background-color: #e9e9eb;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 25px;
+    cursor: pointer;
+
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+form {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+form h2,
+.full {
+    grid-column: 1 / -1;
+}
+
+.half {
+    grid-column: span 2;
+}
+
+.photos {
+    grid-column: span 3;
+}
+
+form button {
+    justify-self: end;
+    align-self: end;
+    background-color: #14213d;
+    color:white;
+}
+
+form div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+input,select{
+    border: 1px solid #e5e5e0;
+    border-radius: 8px;
+    padding: 10px;
+}
